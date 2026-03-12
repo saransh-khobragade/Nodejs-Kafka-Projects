@@ -12,6 +12,6 @@
     "resolveJsonModule": true,
     "declaration": true
   },
-  "include": ["*.ts", "config/**/*.ts"],
+  "include": ["*.ts", "config/**/*.ts", "src/**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }
