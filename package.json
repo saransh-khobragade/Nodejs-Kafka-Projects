@@ -2,12 +2,13 @@
   "name": "kafka-demo-nodejs",
   "version": "1.0.0",
   "description": "A Kafka demo project using Node.js",
-  "main": "index.js",
+  "main": "dist/index.js",
   "scripts": {
-    "start:producer": "node producer.js",
-    "start:consumer": "node consumer.js",
-    "dev:producer": "node --watch producer.js",
-    "dev:consumer": "node --watch consumer.js"
+    "build": "tsc",
+    "start:producer": "ts-node producer.ts",
+    "start:consumer": "ts-node consumer.ts",
+    "dev:producer": "ts-node --transpile-only --watch producer.ts",
+    "dev:consumer": "ts-node --transpile-only --watch consumer.ts"
   },
   "keywords": [
     "kafka",
@@ -20,7 +21,9 @@
     "kafkajs": "^2.2.4"
   },
   "devDependencies": {
-    "dotenv": "^16.3.1"
+    "@types/node": "^20.10.0",
+    "dotenv": "^16.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
   }
 }
-
